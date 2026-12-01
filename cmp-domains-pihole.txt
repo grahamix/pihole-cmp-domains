@@ -338,3 +338,6 @@ proxyjs.luminatinet.com
 proxyjs.bright-sdk.com
 clientsdk.bright-sdk.com
 clientsdk.brdtnet.com
+
+# NOW.tv ads
+2356e.v.fwmrm.net
